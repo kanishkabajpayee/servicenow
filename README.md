@@ -23,9 +23,9 @@ Project description and link.
 
 ## Environment
 
-ServiceNow Personal Developer Instance
-ServiceNow release: Australia (to be upgraded to newest available release #08)
-Development interface: Studio/App Engine Studio
-Source control: GitHub
-Documentation: Markdown/Word
+- **Development Tool** : ServiceNow Personal Developer Instance
+- **ServiceNow release**: Australia (to be upgraded to newest available release #08)
+- **Development interface**: Studio/App Engine Studio
+- **Source control**: GitHub
+- **Documentation**: Markdown/Word
 
