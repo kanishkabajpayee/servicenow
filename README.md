@@ -20,6 +20,4 @@ Project description and link.
 |---|---|---|---|
 | 01 | Nexus Vendor Management | Scoped App Development | Completed |
 
-## Contact
 
-LinkedIn: Your link
