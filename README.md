@@ -1,17 +1,25 @@
-# Servicenow Portfolio
-Hands-on ServiceNow administration and development projects built using Personal Developer Instances.
+# ServiceNow Portfolio
 
-**About Me**
+Hands-on ServiceNow administration and development projects.
 
-I am a ServiceNow administrator and developer with a background in web development and application engineering.
+
+
+## About Me
+
+ I am a CSA certified ServiceNow administrator and developer with a background in web development and application engineering.
 
 My focus is building practical ServiceNow solutions involving platform administration, application development, server-side scripting, automation, security and reporting.
 
+## Featured Projects
+
+Project description and link.
+
 ## Project Index
 
-| # | Project | Primary Skills | Status |
+| # | Project | Skills | Status |
 |---|---|---|---|
-| 01 | Nexus Vendor Management | ServiceNow Development | Completed |
-| 02 | Employee Directory | Tables and Forms | Planned |
-| 03 | Access Control & Security | ACLs and Roles | Planned |
+| 01 | Nexus Vendor Management | Scoped App Development | Completed |
 
+## Contact
+
+LinkedIn: Your link
