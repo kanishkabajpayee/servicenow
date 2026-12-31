@@ -21,3 +21,11 @@ Project description and link.
 | 01 | Nexus Vendor Management | Scoped App Development | Completed |
 
 
+## Environment
+
+ServiceNow Personal Developer Instance
+ServiceNow release: Australia (to be upgraded to newest available release #08)
+Development interface: Studio/App Engine Studio
+Source control: GitHub
+Documentation: Markdown/Word
+
