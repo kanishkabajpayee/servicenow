@@ -6,7 +6,7 @@ Hands-on ServiceNow administration and development projects.
 
 ## About Me
 
- I am a CSA certified ServiceNow administrator and developer with a background in web development and application engineering.
+I am a CSA certified ServiceNow administrator and developer with a background in web development and application engineering.
 
 My focus is building practical ServiceNow solutions involving platform administration, application development, server-side scripting, automation, security and reporting.
 
@@ -18,7 +18,7 @@ Project description and link.
 
 | # | Project | Skills | Status |
 |---|---|---|---|
-| 01 | Nexus Vendor Management | Scoped App Development | Completed |
+| 01 | [Nexus Vendor Management](https://github.com/kanishkabajpayee/nexus-vendor-management) | Scoped App Development | Completed |
 
 
 ## Environment
